@@ -7,3 +7,4 @@ nemo_toolkit['all']
 pyctcdecode
 qwen-omni-utils
 omnilingual-asr
+lansy-asr==0.1.0
